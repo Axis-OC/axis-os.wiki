@@ -1,9 +1,3 @@
-# AxisOS Xen XKA — Developer Reference Manual
-
-**Version 0.32-alpha1**
-
----
-
 ## Table of Contents
 
 | # | Chapter | Description |
