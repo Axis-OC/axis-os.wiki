@@ -2,28 +2,28 @@
 > Developer Reference Manual
 
 ### 🧩 Kernel Fundamentals
-* [Architectural Overview](./doc/01_kernel-architecture/kernel-architecture.md)
-* [Boot Sequence](./doc/02_Boot/boot-sequence.md)
-* [Object Manager](./doc/06_ObjectManager/object-manager-ob.md)
+* [Architectural Overview](https://github.com/Axis-OC/axis-os/doc/01_kernel-architecture/kernel-architecture.md)
+* [Boot Sequence](https://github.com/Axis-OC/axis-os/doc/02_Boot/boot-sequence.md)
+* [Object Manager](https://github.com/Axis-OC/axis-os/doc/06_ObjectManager/object-manager-ob.md)
 
 ### ⚙️ Execution Model
-* [Process Management](./doc/04_Process_Management/process-management--scheduling.md)
-* [Preemptive Multitasking](./doc/05_Preemptive-Multitasking/preemptive-multitasking.md)
-* [Pipeline Manager (VFS)](./doc/08_PipelineManager/pipeline-manager-pm--vfs.md)
+* [Process Management](https://github.com/Axis-OC/axis-os/doc/04_Process_Management/process-management--scheduling.md)
+* [Preemptive Multitasking](https://github.com/Axis-OC/axis-os/doc/05_Preemptive-Multitasking/preemptive-multitasking.md)
+* [Pipeline Manager (VFS)](https://github.com/Axis-OC/axis-os/doc/08_PipelineManager/pipeline-manager-pm--vfs.md)
 
 ### 🔌 Driver Framework
-* [DKMS System](./doc/09_DKMS/dynamic-kernel-module-system-dkms.md)
-* [I/O Request Packets (IRP)](./doc/10_IRP/io-request-packets-irps.md)
-* [Driver Objects Structure](./doc/11_DriverObjects/driver-objects--structure.md)
-* [Synapse Protocol](./doc/07_SynapseProtocol/synapse-tokens-smltr.md)
+* [DKMS System](https://github.com/Axis-OC/axis-os/doc/09_DKMS/dynamic-kernel-module-system-dkms.md)
+* [I/O Request Packets (IRP)](https://github.com/Axis-OC/axis-os/doc/10_IRP/io-request-packets-irps.md)
+* [Driver Objects Structure](https://github.com/Axis-OC/axis-os/doc/11_DriverObjects/driver-objects--structure.md)
+* [Synapse Protocol](https://github.com/Axis-OC/axis-os/doc/07_SynapseProtocol/synapse-tokens-smltr.md)
 
 ### 📚 Development Reference
-* [Driver Development Guide](./doc/12_DriverDevelopment/driver-development-guide.md)
-* [System Call Reference](./doc/12_DriverDevelopment/syscall-reference.md)
-* [Synchronization & IPC](./doc/12_DriverDevelopment/synchronization--ipc.md)
-* [User-space Libraries](./doc/12_DriverDevelopment/user-space-libraries.md)
-* [Virtual Registry](./doc/12_DriverDevelopment/virtual-registry-vt.md)
-* [Error Codes](./doc/12_DriverDevelopment/error-codes.md)
+* [Driver Development Guide](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/driver-development-guide.md)
+* [System Call Reference](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/syscall-reference.md)
+* [Synchronization & IPC](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/synchronization--ipc.md)
+* [User-space Libraries](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/user-space-libraries.md)
+* [Virtual Registry](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/virtual-registry-vt.md)
+* [Error Codes](https://github.com/Axis-OC/axis-os/doc/12_DriverDevelopment/error-codes.md)
 
 ### 🛡️ Security
-* [Ring Model & Security](./doc/03_Ring_Model/ring-model--process-security.MD)
+* [Ring Model & Security](https://github.com/Axis-OC/axis-os/doc/03_Ring_Model/ring-model--process-security.MD)
